@@ -1,210 +1,210 @@
 {
-  "updated_at": "25/12/2026 · 08:15 hrs (Chile)",
+  "updated_at": "25/12/2026 · 15:06 hrs (Chile)",
   "items": [
     {
       "category": "economia",
       "category_label": "Economía & Mercados",
-      "headline": "Tribunal Ambiental decreta medidas cautelares tras derrames en Los Bronces",
+      "headline": "Trombas marinas en Tomé sorprenden en plena Navidad",
+      "url": "http://www.df.cl/tres-trombas-marinas-sorprenden-en-tome-durante-la-manana-de-navidad-y",
+      "date": "25/12/2026",
+      "formal": "Publicado el 25/12/2026: Tres trombas marinas afectaron la costa de Tomé durante la mañana navideña sin dejar daños graves reportados. Las autoridades locales reforzaron los llamados a la precaución de bañistas y residentes.",
+      "tribuna": "¡Qué manera de arrancar la Navidad! Menos mal que no pasó a mayores, pero el clima ya no respeta ni las festividades.",
+      "image": ""
+    },
+    {
+      "category": "economia",
+      "category_label": "Economía & Mercados",
+      "headline": "Gobierno descarta vínculo en niveles de manganeso en río Maipo",
+      "url": "http://www.df.cl/empresas/mineria/gobierno-descarta-vinculo-entre-niveles-de-manganeso-y-emergencia-de-los",
+      "date": "25/12/2026",
+      "formal": "Publicado el 25/12/2026: El ministro de Minería aclaró que los análisis presentados sobre el río Maipo carecen de sustento oficial. Se anunció una ampliación de los monitoreos agrícolas en la zona afectada.",
+      "tribuna": "Siempre se tiran la pelota entre autoridades mientras los agricultores quedan con la incertidumbre a cuestas.",
+      "image": ""
+    },
+    {
+      "category": "economia",
+      "category_label": "Economía & Mercados",
+      "headline": "Tribunal Ambiental decreta medidas cautelares por derrames",
       "url": "http://www.df.cl/empresas/medio-ambiente/tribunal-ambiental-decreta-medidas-cautelares-tras-derrames-en-los-bronces",
       "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: La instancia especializada adoptó nuevas acciones prejudiciales solicitadas por el CDE. La medida busca mitigar el impacto ambiental en la zona tras las fiscalizaciones.",
-      "tribuna": "Menos mal que alguien fiscaliza a los gigantes mineros. Ojalá paguen los platos rotos y dejen de contaminar.",
+      "formal": "Publicado el 24/12/2026: La instancia especializada determinó que el cese de las descargas en Los Bronces resulta insuficiente. Se acogieron parcialmente las acciones solicitadas por el Consejo de Defensa del Estado.",
+      "tribuna": "Por fin la justicia ambiental se pone los pantalones con las grandes empresas mineras.",
       "image": ""
     },
     {
       "category": "economia",
       "category_label": "Economía & Mercados",
-      "headline": "La deuda de las inmobiliarias en Chile: postventa sigue estancada",
+      "headline": "Inmobiliarias en Chile: postventa acumula años de baja satisfacción",
       "url": "http://www.df.cl/empresas/construccion/la-deuda-de-las-inmobiliarias-en-chile-postventa-lleva-siete-anos-sin",
       "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: Un estudio de Best Place to Live reveló que la satisfacción en postventa lleva siete años sin superar el 27%. El país se ubicó tercero entre ocho mercados latinoamericanos en 2026.",
-      "tribuna": "Comprar casa en Chile es jugarse la lotería con las fallas de construcción. Las inmobiliarias te cobran un ojo de la cara y después brillan por su ausencia.",
+      "formal": "Publicado el 24/12/2026: Un estudio reciente posicionó a Chile en el tercer puesto entre ocho mercados latinoamericanos evaluados. El talón de Aquiles sigue siendo el servicio posterior a la entrega de viviendas.",
+      "tribuna": "Te venden departamentos a precio de oro y después ni responden cuando llueve y se llueve toda la casa.",
       "image": ""
     },
     {
       "category": "economia",
       "category_label": "Economía & Mercados",
-      "headline": "Chubb compra ASSA seguros por US$ 1.200 millones en Centroamérica",
+      "headline": "Chubb adquiere ASSA seguros por US$ 1.200 millones",
       "url": "http://www.df.cl/empresas/chubb-compra-assa-seguros-por-us-1-200-millones-y-se-consolida-en",
       "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: La operación corporativa abarca seis mercados clave de la región. Se proyecta que el cierre definitivo de la transacción ocurra durante el transcurso del año 2027.",
-      "tribuna": "Los tiburones de las finanzas siguen concentrando el mercado en pocas manos. Mientras tanto, los seguros para los ciudadanos de a pie siguen subiendo sin parar.",
-      "image": ""
-    },
-    {
-      "category": "economia",
-      "category_label": "Economía & Mercados",
-      "headline": "Bolsa de Santiago cierra con leve alza gracias al impulso de Latam",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-igwkw",
-      "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: La plaza local registró un desempeño moderado en una jornada reducida por la víspera navideña. El resto de los mercados latinoamericanos y Wall Street mostraron mayores avances.",
-      "tribuna": "La bolsa se mueve por puras migajas mientras la economía real sigue apretando el bolsillo. Nadie se vuelve millonario con estos movimientos de feria.",
-      "image": ""
-    },
-    {
-      "category": "economia",
-      "category_label": "Economía & Mercados",
-      "headline": "Las Salinas responde a cargos de la SMA y pide reunión técnica",
-      "url": "http://www.df.cl/empresas/construccion/las-salinas-responde-a-cargos-de-la-sma-y-solicitara-reunion-tecnica-con-la",
-      "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: La compañía argumentó que las observaciones de la autoridad corresponden a discrepancias metodológicas en los reportes. Asimismo, descartó categóricamente la existencia de riesgos sanitarios graves.",
-      "tribuna": "Siempre la misma historia: las grandes empresas minimizan las faltas y mandan a los abogados a negociar. Queremos soluciones reales, no más reuniones técnicas.",
+      "formal": "Publicado el 24/12/2026: La millonaria operación abarca seis mercados clave de la región centroamericana. El proceso de consolidación total se proyecta para concretarse durante el año 2027.",
+      "tribuna": "Los tiburones de las finanzas siguen comprando todo a su paso mientras los bolsillos comunes sufren.",
       "image": ""
     },
     {
       "category": "chile",
       "category_label": "Fútbol Chileno",
-      "headline": "Maximiliano Romero deja Colo Colo y se marcha al León de México",
-      "url": "https://www.latercera.com/el-deportivo/noticia/el-campeon-no-logra-retener-a-uno-de-sus-goleadores-maximiliano-romero-se-va-de-colo-colo-rumbo-a-mexico/",
-      "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: El club mexicano oficializó la contratación del delantero argentino este 24 de diciembre. De esta manera, el Cacique sufrió una dura baja al no poder retener a su carta de gol.",
-      "tribuna": "Se nos va el único que embocaba las pelotas claras en el área. La dirigencia alba otra vez durmiendo en los laureles y armando planteles a medias.",
-      "image": "https://www.latercera.com/resizer/v2/COOFBEU7CVHXVKUPWRJJD7OWSQ.jpg?auth=f4f92a4389694c9a072cd81f95be919faf3c60255c108e2921304d0ae89f0c10&smart=true&width=1280&height=854"
-    },
-    {
-      "category": "chile",
-      "category_label": "Fútbol Chileno",
-      "headline": "Luis Pavez es oficialmente nuevo jugador de Universidad Católica",
-      "url": "https://www.latercera.com/el-deportivo/noticia/es-un-club-que-te-exige-ser-campeon-luis-pavez-es-oficialmente-nuevo-jugador-de-la-uc/",
-      "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: El exlateral de O'Higgins fue presentado este jueves como refuerzo cruzado para la temporada 2027. El jugador destacó la exigencia histórica de la institución.",
-      "tribuna": "Buen fichaje para tapar los forados que teníamos en la banda izquierda. Ojalá rinda desde el primer partido y no se quede en puras promesas.",
-      "image": "https://www.latercera.com/resizer/v2/U7QGNDBVU5E5NE3MYZKKXCUCLQ.png?auth=ac0f80d310bf94091b3360bb2812312750053df9a6dd632b1944eee30f51bec0&smart=true&width=1182&height=876"
-    },
-    {
-      "category": "chile",
-      "category_label": "Fútbol Chileno",
-      "headline": "Jorge Uauy respalda la candidatura de Fernando Aguad para la Federación",
-      "url": "https://www.latercera.com/el-deportivo/noticia/con-jorge-oryan-y-francisco-ceresuela-en-la-lista-jorge-uauy-anuncia-su-apoyo-a-fernando-aguad-para-la-federacion/",
-      "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: El presidente electo de Quilín oficializó su apoyo a una lista de consenso que incluye a figuras como Jorge O’Ryan y Francisco Ceresuela. El movimiento busca ordenar la testera del fútbol nacional.",
-      "tribuna": "Cambian los nombres pero los manejos turbios en la testera siguen siendo exactamente los mismos. El fútbol chileno necesita una limpieza de raíz urgentemente.",
-      "image": "https://www.latercera.com/resizer/v2/37JUIVEBT5HR7GX5QE7NAQAUII.jpg?auth=4f60e9c9e82c02076051e70c7ff2f08da53a61861c1c3bfccbe35d03648a5c05&smart=true&width=1280&height=854"
-    },
-    {
-      "category": "argentina",
-      "category_label": "Fútbol Argentino",
-      "headline": "Leandro Paredes se mete entre los 100 mejores del planeta según The Guardian",
-      "url": "https://www.ole.com.ar/boca-juniors/leandroparedes-ligaprofesional-lionelmessi-theguardian-boca-bombonera-mundial2026-roma_0_kXt6Buai95.html",
-      "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: El capitán de Boca Juniors ocupó el puesto 74 en el prestigioso ranking internacional del medio británico. Es además el único futbolista de la liga argentina en aparecer en dicho listado.",
-      "tribuna": "¡Qué locura lo del campeón del mundo! Demuestra que el nivel de nuestra liga todavía exporta jerarquía pura a pesar de todo.",
-      "image": "https://www.ole.com.ar/images/2026/11/26/8a3PZmlZx_1200x630__1.jpg"
-    },
-    {
-      "category": "argentina",
-      "category_label": "Fútbol Argentino",
-      "headline": "AFA oficializa los nuevos precios de las entradas para el fútbol argentino en 2027",
-      "url": "https://www.ole.com.ar/futbol-primera/afa-entradas-valores-precios-proxima-temporada-pesos-valores_0_Esdy0x3H9g.html",
-      "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: Mediante un boletín oficial emitido en vísperas navideñas, la asociación dio a conocer los valores actualizados de los tickets. Los aumentos regirán desde el arranque de la próxima temporada.",
-      "tribuna": "Ir a la cancha se va a convertir en un lujo exclusivo para pocos bolsillos. Nos siguen sacando la plata del bolsillo a los hinchas de toda la vida.",
-      "image": "https://www.ole.com.ar/images/2026/12/24/hdcC6BrTq_1200x630__1.jpg"
-    },
-    {
-      "category": "argentina",
-      "category_label": "Fútbol Argentino",
-      "headline": "River Plate define las fechas y el formato para el inicio de su pretemporada",
-      "url": "https://www.ole.com.ar/river-plate/river-plate-leonardo-ponzio-fecha-inicio-pretemporada-cantilo_0_BEqlMewpU9.html",
-      "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: El plantel profesional trabajará en dos tandas organizadas en las instalaciones de Cantilo. Los futbolistas contarán con un día extra de descanso antes de arrancar los trabajos físicos.",
-      "tribuna": "Esperemos que esta pretemporada sirva para enmendar los papelones del año pasado. Hay plantel para pelear todo, falta que respondan en la cancha.",
-      "image": "https://www.ole.com.ar/images/2026/12/20/QwxGtIlIJ_1200x630__1.jpg"
-    },
-    {
-      "category": "italia",
-      "category_label": "Fútbol Italiano",
-      "headline": "Lazio pasa Navidad en la cima de la Serie A pero sin garantizar el Scudetto",
-      "url": "https://football-italia.net/top-of-serie-a-christmas-encouraging-for-lazio/",
+      "headline": "Deportes Concepción asegura la continuidad de Fernando Díaz",
+      "url": "https://www.latercera.com/el-deportivo/noticia/deportes-concepcion-pone-fin-al-misterio-y-anuncia-que-fernando-diaz-sigue-en-la-banca/",
       "date": "25/12/2026",
-      "formal": "Publicado el 25/12/2026: El conjunto romano culmina las festividades navideñas en lo más alto de la tabla general del Calcio. Sin embargo, los analistas recuerdan que llegar punteros a esta altura no asegura el título final.",
-      "tribuna": "Nadie se esperaba ver a la Lazio liderando en estas fechas. Ojalá aguanten el ritmo infernal de los gigantes y den la gran sorpresa del año.",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/frosinone-calcio-v-ss-lazio-seri-4.jpg"
+      "formal": "Publicado el 25/12/2026: Los lilas llegaron a un acuerdo definitivo con el experimentado director técnico. Su vínculo contractual fue extendido para liderar el proyecto deportivo durante todo el 2027.",
+      "tribuna": "Buena decisión de la directiva para mantener un proyecto serio y buscar el ascenso con calma.",
+      "image": "https://www.latercera.com/resizer/v2/TWSWSSWAKFA4HOKGHTGWZEWPME.jpg?auth=76f169b2ee618036ba50e9f92a149d0ea1255ea82b072054a8f368acfd5383ce&smart=true&width=3174&height=2116"
+    },
+    {
+      "category": "chile",
+      "category_label": "Fútbol Chileno",
+      "headline": "Flamengo le cierra la puerta a River por Erick Pulgar",
+      "url": "https://www.latercera.com/el-deportivo/noticia/jugador-intransferible-flamengo-le-da-un-portazo-a-river-plate-frente-al-interes-por-erick-pulgar/",
+      "date": "25/12/2026",
+      "formal": "Publicado el 25/12/2026: El cuadro argentino intentó fichar al mediocampista chileno en este mercado de pases. Sin embargo, la directiva del Mengão lo declaró intransferible para la próxima temporada.",
+      "tribuna": "En Brasil saben que Pulgar es clave y ni locos lo van a regalar a un rival directo del continente.",
+      "image": "https://www.latercera.com/resizer/v2/6YIBGY7VRZH3DAPMVRPXEDYSKA.jpg?auth=d035a504d7914bfe78bea72b1e654faab6aceb431080c01783848023105d16aa&smart=true&width=1458&height=820"
+    },
+    {
+      "category": "chile",
+      "category_label": "Fútbol Chileno",
+      "headline": "Francisco González Metilli se acerca como refuerzo de la UC",
+      "url": "https://www.latercera.com/el-deportivo/noticia/el-cuarto-refuerzo-cruzado-se-acerca-quien-es-francisco-gonzalez-metilli-el-volante-que-esta-a-un-paso-de-la-uc/",
+      "date": "25/12/2026",
+      "formal": "Publicado el 25/12/2026: El mediocampista argentino de 29 años está a detalles de incorporarse a Universidad Católica. Viene de consagrarse campeón en el fútbol transandino durante la última temporada.",
+      "tribuna": "Ojalá que este volante argentino llegue a poner orden y quite esa modorra que tuvo el mediocampo cruzado.",
+      "image": "https://www.latercera.com/resizer/v2/URAJ35P44NGZNE67P6ICHP2W3I.jpg?auth=582e2a646dfdd91b8b528f98fde212f1383ca9a97f80f5fcdb90f73f04737f95&smart=true&width=1250&height=833"
+    },
+    {
+      "category": "argentina",
+      "category_label": "Fútbol Argentino",
+      "headline": "El mapa del mercado de pases y refuerzos en Boca Juniors",
+      "url": "https://www.ole.com.ar/boca-juniors/mapa-mercado-pases-boca-2027-restructuracion_0_bQXGL75bop.html",
+      "date": "25/12/2026",
+      "formal": "Publicado el 25/12/2026: La dirigencia xeneize trabaja contrarreloj para definir incorporaciones y salidas del plantel. El cuerpo técnico busca piezas específicas para encarar los torneos locales e internacionales.",
+      "tribuna": "En Boca nunca hay paz; entre llegadas y salidas, los hinchas ya están con los nervios de punta.",
+      "image": ""
+    },
+    {
+      "category": "argentina",
+      "category_label": "Fútbol Argentino",
+      "headline": "El premio especial que entregó Ponzio al plantel de River",
+      "url": "https://www.ole.com.ar/river-plate/river-plantel-ponzio-pretemporada-inicio-descanso_0_hOTfasoWHs.html",
+      "date": "25/12/2026",
+      "formal": "Publicado el 25/12/2026: El cuerpo técnico millonario definió las fechas clave para el inicio de los trabajos de pretemporada. Los jugadores disfrutan de sus últimos días de descanso antes del rigor físico.",
+      "tribuna": "Esperemos que este descanso sirva para recargar energías porque el año que viene la exigencia será máxima.",
+      "image": ""
+    },
+    {
+      "category": "argentina",
+      "category_label": "Fútbol Argentino",
+      "headline": "Daniel Vila apunta contra la gestión arbitral de la AFA",
+      "url": "https://www.ole.com.ar/independiente-mza/daniel-vila-arbitros-var-sorteo-tapia-afa_0_l3FeZMyLkl.html",
+      "date": "25/12/2026",
+      "formal": "Publicado el 25/12/2026: El dirigente cuestionó los métodos actuales para la designación de los jueces en el fútbol argentino. Además, propuso implementar sorteos transparentes para evitar suspicacias arbitrales.",
+      "tribuna": "Al fin alguien dice en voz alta lo que todos ven fecha a fecha en el fútbol argentino.",
+      "image": "https://www.ole.com.ar/images/2026/12/09/MGiFliijf_1200x630__1.jpg"
     },
     {
       "category": "italia",
       "category_label": "Fútbol Italiano",
-      "headline": "Napoli y el Inter lideran la carrera por fichar a la joya Gustavo Varela",
+      "headline": "Napoli y Inter lideran la pelea por el fichaje de Gustavo Varela",
       "url": "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race/",
       "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: Según reportes de La Gazzetta dello Sport, ambos clubes italianos marchan por delante del Tottenham en la pelea por el jugador del Monza. La puja por su fichaje promete intensificarse en enero.",
-      "tribuna": "El Monza tiene una mina de oro con este pibe. Si el Inter se avispas, se lleva a un crack para dominar el mediocampo por una década.",
+      "formal": "Publicado el 24/12/2026: El joven talento del Monza genera alto interés en el mercado europeo actual. Clubes de la Premier League también vigilan de cerca su situación contractual.",
+      "tribuna": "Varela pinta para crack y cualquiera de los grandes de Italia se va a llevar una joyita.",
       "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Varela-Ramon-414x289.jpg"
     },
     {
       "category": "italia",
       "category_label": "Fútbol Italiano",
-      "headline": "Inter de Milán perfila un movimiento estelar para fichar a Gianluigi Donnarumma",
-      "url": "https://football-italia.net/report-inter-donnarumma-man-city-exit-2027/",
+      "headline": "Atalanta fija el precio de salida para Lorenzo Bernasconi",
+      "url": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi/",
       "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: La prensa italiana señala al portero italiano como el principal objetivo nerazzurro de cara al mercado de 2027. Su salida del fútbol inglés empieza a ganar fuerza entre los rotativos.",
-      "tribuna": "Volver a Italia sería un bombazo tremendo para Donnarumma. Los hinchas del Milan van a querer matarlo si se pone la camiseta del clásico rival.",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/manchester-city-v-hull-city-prem-1-414x276.jpg"
+      "formal": "Publicado el 24/12/2026: La directiva bergamasca estableció una cifra base para negociar con los clubes interesados. Juventus encabeza la lista de pretendientes para quedarse con los servicios del jugador.",
+      "tribuna": "La Atalanta nunca regala nada y la Juve va a tener que poner buenos billetes si lo quiere.",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/09/Nico-Gonzalez-Ederson-Lorenzo-Bernasconi-414x278.jpg"
+    },
+    {
+      "category": "italia",
+      "category_label": "Fútbol Italiano",
+      "headline": "Lazio sorprende y se mantiene en la cima durante Navidad",
+      "url": "https://football-italia.net/top-of-serie-a-christmas-encouraging-for-lazio/",
+      "date": "25/12/2026",
+      "formal": "Publicado el 25/12/2026: El conjunto romano cierra las festividades ocupando el primer lugar de la tabla en la Serie A. Históricamente, llegar líderes a esta altura ilusiona pero no garantiza el título.",
+      "tribuna": "Nadie tenía a la Lazio arriba en Navidad, pero aguantar ese ritmo hasta mayo será otra historia.",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/frosinone-calcio-v-ss-lazio-seri-4.jpg"
     },
     {
       "category": "brasil",
       "category_label": "Fútbol Brasileño",
-      "headline": "Jürgen Klopp reacciona sorprendido ante un mensaje de Pep Guardiola",
-      "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/25/klopp-e-surpreendido-com-mensagem-de-guardiola-durante-entrevista-estou-muito-chateado-com-voce.ghtml",
+      "headline": "Abel Ferreira pasa Navidad en Portugal y manda mensaje al Palmeiras",
+      "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/25/abel-ferreira-passa-natal-em-portugal-vestido-de-palmeiras-e-manda-mensagem.ghtml",
       "date": "25/12/2026",
-      "formal": "Publicado el 25/12/2026: El estratega alemán fue sorprendido en directo durante un podcast con un recado amistoso de su histórico colega catalán. La complicidad entre ambos entrenadores generó gran eco mediático.",
-      "tribuna": "¡Qué grande ver a dos genios del banco tirándose buena onda entre risas! Hace bien ver un poco de camaradería en este deporte tan tóxico.",
-      "image": "https://s2-ge.glbimg.com/RBdmGeQsmgHMrA2WLdYdiWNI3Gc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/G/1/jBt1tWRnuzLV230ecsOg/gettyimages-2066115195.jpg"
+      "formal": "Publicado el 25/12/2026: El técnico portugués disfruta de sus vacaciones familiares en su país natal luciendo colores del club. Desde allí envió saludos a toda la hinchada del Verdão.",
+      "tribuna": "Hasta en vacaciones Abel respira Palmeiras, es un enfermo lindo del fútbol.",
+      "image": "https://s2-ge.glbimg.com/TonVo88CQYcMq2Le-Q9-viZ3fVk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/5/z4H5A9SeOUK9JtkPNglg/colagem-1798217133992.jpg"
     },
     {
       "category": "brasil",
       "category_label": "Fútbol Brasileño",
-      "headline": "Gatito Fernández abre las puertas a su retorno al Botafogo en la Serie B",
-      "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/25/gatito-abre-as-portas-para-volta-ao-botafogo-na-serie-b-e-abencoa-gabriel-no-gol-salvou-o-time.ghtml",
+      "headline": "Piquerez descansa en las playas de Alagoas junto a su pareja",
+      "url": "https://ge.globo.com/al/futebol/noticia/2026/12/25/piquerez-escolhe-praia-paradisiaca-em-al-para-curtir-ferias-com-a-esposa.ghtml",
       "date": "25/12/2026",
-      "formal": "Publicado el 25/12/2026: El histórico arquero paraguayo manifestó su disposición total para colaborar con el club carioca en su etapa en segunda división. Asimismo, respaldó el nivel mostrado por su sucesor bajo los tres palos.",
-      "tribuna": "Eso es tener amor verdadero por una camiseta. Volver al club cuando peor está demuestra la calidad humana de este tipo.",
-      "image": "https://s2-ge.glbimg.com/06cjAmt77EK_FSfM71uB5USKP3k=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/X/M/lySIsLTPSzjjt4ISv3KA/54022251804-62d8ba174c-k.jpg"
+      "formal": "Publicado el 25/12/2026: El lateral izquierdo del Palmeiras aprovecha el receso para recargar energías en el litoral brasileño. El jugador busca desconectarse tras una exigente temporada.",
+      "tribuna": "Se lo merece el uruguayo después de correr toda la banda durante el año.",
+      "image": "https://s2-ge.glbimg.com/KKq3fNCA3EygI26pT183j5juxfA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/f/1GFUDGQ1m0YB2kvl5mtQ/saveclip.app-966321768-1157887323775889-8843178098938018484-n.png"
     },
     {
       "category": "brasil",
       "category_label": "Fútbol Brasileño",
-      "headline": "São Paulo y Lucas Moura se reúnen para negociar la renovación de contrato",
-      "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/25/presente-de-natal-otimistas-sao-paulo-e-lucas-se-reunem-para-negociar-renovacao-de-contrato.ghtml",
+      "headline": "Paulo Pezzolano asume la dirección técnica de Botafogo",
+      "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/25/votacao-torcida-do-botafogo-aprova-contratacao-de-pezzolano-veja.ghtml",
       "date": "25/12/2026",
-      "formal": "Publicado el 25/12/2026: La directiva tricolor agendó un encuentro clave con el atacante este viernes navideño para definir su continuidad en 2027. Ambas partes manejan un optimismo prudente respecto al acuerdo.",
-      "tribuna": "Renovar a Lucas es la mejor noticia de Navidad que nos podían dar. El tipo siente los colores y es el alma indiscutible de este equipo.",
-      "image": "https://s2-ge.glbimg.com/GX1CJ2BY2vMlOMZ6BSMroml7O8o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/p/qmKOr8SyAaPwGgoBPR9Q/rib5385.jpg"
+      "formal": "Publicado el 25/12/2026: La hinchada del Fogão aprobó mayoritariamente la llegada del estratega uruguayo al banco. El club busca reestructurarse con un proyecto competitivo de cara al 2027.",
+      "tribuna": "Pezzolano tiene carácter de sobra para manejar ese camarín y devolver al Botafogo a lo alto.",
+      "image": "https://s2-ge.glbimg.com/IUazBxSt4wVOHTuMIBmy4RqvGjA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/a/ND3HvgQzKisXiepsEhKQ/rib4114.jpg"
     },
     {
       "category": "mis_equipos",
       "category_label": "AC Milan & Palestino",
-      "headline": "Mauro Tassotti advierte al próximo fichaje del Milan sobre la dura competencia",
-      "url": "https://football-italia.net/tassotti-warns-milan-next-signing-tomori/",
-      "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: El histórico exdefensor rossonero señaló que no será nada sencillo para ningún refuerzo desplazar a Fikayo Tomori de la zaga titular. La exigencia defensiva sigue siendo máxima en Milanello.",
-      "tribuna": "Tassotti tiene toda la razón, nadie entra al once titular del Milan regalando nada. El que llegue va tener que sudar la camiseta el doble.",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Goncalo-Ramos-Mario-Gila-414x280.jpg"
+      "headline": "Palestino planifica su plantilla para la próxima temporada",
+      "url": "https://www.latercera.com/el-deportivo/noticia/deportes-concepcion-pone-fin-al-misterio-y-anuncia-que-fernando-diaz-sigue-en-la-banca/",
+      "date": "25/12/2026",
+      "formal": "Publicado el 25/12/2026: El cuadro tetracolor evalúa nombres en el mercado para reforzar su plantel internacional. La dirigencia apunta a mantener el protagonismo tanto en el torneo local como en copas.",
+      "tribuna": "El Tino Tino siempre se las arregla con poco presupuesto para complicar a los grandes.",
+      "image": "https://www.latercera.com/resizer/v2/TWSWSSWAKFA4HOKGHTGWZEWPME.jpg?auth=76f169b2ee618036ba50e9f92a149d0ea1255ea82b072054a8f368acfd5383ce&smart=true&width=3174&height=2116"
     },
     {
       "category": "mis_equipos",
       "category_label": "AC Milan & Palestino",
-      "headline": "Inter acecha al Atlético de Madrid y fija su mirada en Mohamed Simakan",
-      "url": "https://football-italia.net/inter-simakan-atletico-madrid-le-normand-2027/",
-      "date": "24/12/2026",
-      "formal": "Publicado el 24/12/2026: La directiva interista explora alternativas defensivas de peso ante posibles movimientos en su plantilla para el próximo año. El club sigue de cerca los movimientos en el mercado español.",
-      "tribuna": "Necesitamos un central con pierna fuerte y buen juego aéreo si queremos asegurar la defensa. Simakan encajaría perfecto en nuestro esquema.",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/al-nassr-v-al-sadd-afc-champions-league-elite-414x276.jpg"
-    },
-    {
-      "category": "mis_equipos",
-      "category_label": "AC Milan & Palestino",
-      "headline": "La Serie A define sus grandes prioridades de fichajes para la segunda mitad",
+      "headline": "AC Milan busca refuerzos invernales para repuntar en la Serie A",
       "url": "https://football-italia.net/christmas-transfer-gifts-serie-a-title-race/",
       "date": "25/12/2026",
-      "formal": "Publicado el 25/12/2026: Los principales animadores del Calcio analizan qué incorporaciones necesitan bajo el árbol navideño para potenciar sus planteles. La pelea por el Scudetto y puestos europeos está al rojo vivo.",
-      "tribuna": "Como hincha solo le pido a la directiva que no traigan paquetes y refuercen donde de verdad duele. Queda medio torneo y hay que dar el golpe final.",
+      "formal": "Publicado el 25/12/2026: La directiva rossonera analiza incorporar nuevas piezas clave durante el mercado de enero. El objetivo es corregir irregularidades tácticas y escalar posiciones en la tabla italiana.",
+      "tribuna": "Necesitamos fichajes urgentes en el mediocampo si queremos pelearle arriba al Inter y a la Lazio.",
       "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/McTominay-De-Bruyne-hug-414x283.jpg"
+    },
+    {
+      "category": "mis_equipos",
+      "category_label": "AC Milan & Palestino",
+      "headline": "Palestino blinda a sus figuras jóvenes ante sondeos del extranjero",
+      "url": "https://www.latercera.com/el-deportivo/noticia/lo-miran-en-europa-los-clubes-de-la-premier-league-y-de-escocia-que-siguen-a-gedeon-diaz-la-nueva-promesa-de-colo-colo/",
+      "date": "25/12/2026",
+      "formal": "Publicado el 25/12/2026: El club árabe prioriza la estabilidad de su cantera frente al interés de clubes externos. La política institucional sigue enfocada en potenciar talentos propios antes de venderlos.",
+      "tribuna": "Bien por Palestino por cuidar su cantera y no dejar que se lleven a los pibes por dos monedas.",
+      "image": "https://www.latercera.com/resizer/v2/LK2BO6H3TZH3LHULIKPWIP2AS4.jpg?auth=77a334c20d273f12ee24809c7140bbef068663c49ad3a10df21b740748703245&smart=true&width=3577&height=2384"
     },
     {
       "category": "fichajes",
       "category_label": "Fichajes & Rumores",
-      "headline": "Napoli y el Inter lideran la carrera por fichar a la joya Gustavo Varela",
+      "headline": "Tottenham e Inter apuntan al fichaje de Gustavo Varela",
       "url": "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race/",
       "date": "24/12/2026",
       "player_name": "Gustavo Varela",
@@ -216,7 +216,7 @@
     {
       "category": "fichajes",
       "category_label": "Fichajes & Rumores",
-      "headline": "Atalanta fija el precio definitivo para la salida del joven Lorenzo Bernasconi",
+      "headline": "Juventus acelera negociaciones por Lorenzo Bernasconi",
       "url": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi/",
       "date": "24/12/2026",
       "player_name": "Lorenzo Bernasconi",
@@ -228,26 +228,26 @@
     {
       "category": "fichajes",
       "category_label": "Fichajes & Rumores",
-      "headline": "El mercado de River: la joya de selección Mauro Coronel sigue firme en carpeta",
-      "url": "https://www.ole.com.ar/river-plate/river-plate-mauro-coronel-negociacion-joya-paraguay_0_2ELCyF9txL.html",
-      "date": "24/12/2026",
-      "player_name": "Mauro Coronel",
-      "from_club": "Selección de Paraguay",
-      "to_club": "River Plate",
+      "headline": "Boca Juniors define el mapa de altas y bajas para el 2027",
+      "url": "https://www.ole.com.ar/boca-juniors/mapa-mercado-pases-boca-2027-refuerzos-prestamos-renovaciones-salidas_0_bQXGL75bop.html",
+      "date": "25/12/2026",
+      "player_name": "Plantel general",
+      "from_club": "Boca Juniors",
+      "to_club": "Boca Juniors",
       "transfer_status": "RUMOR",
-      "image": "https://www.ole.com.ar/images/2026/12/04/QTAT-N49V_1200x630__1.jpg"
+      "image": "https://www.ole.com.ar/images/2026/12/11/GClw8b2O3_1200x630__1.jpg"
     },
     {
       "category": "fichajes",
       "category_label": "Fichajes & Rumores",
-      "headline": "Inter de Milán perfila un fichaje bomba con Gianluigi Donnarumma para 2027",
-      "url": "https://football-italia.net/report-inter-donnarumma-man-city-exit-2027/",
-      "date": "24/12/2026",
-      "player_name": "Gianluigi Donnarumma",
-      "from_club": "Manchester City",
-      "to_club": "Inter",
-      "transfer_status": "RUMOR",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/manchester-city-v-hull-city-prem-1-414x276.jpg"
+      "headline": "Juan Pablo Vojvoda renueva su vínculo oficial con Fortaleza",
+      "url": "https://www.ole.com.ar/futbol-internacional/america/juan-pablo-vojvoda-fortaleza-renovacion-navidad-mensaje-harry-potter-brasileirao_0_SOGbHyZn6f.html",
+      "date": "25/12/2026",
+      "player_name": "Juan Pablo Vojvoda",
+      "from_club": "Racing",
+      "to_club": "Fortaleza",
+      "transfer_status": "OFICIAL",
+      "image": "https://www.ole.com.ar/images/2026/12/25/GccS0mJPY_1200x630__1.jpg"
     }
   ]
 }
