@@ -1,55 +1,65 @@
 {
-  "updated_at": "30/12/2026 · 21:45 hrs (Chile)",
+  "updated_at": "31/12/2026 · 05:49 hrs (Chile)",
   "items": [
     {
       "category": "economia",
       "category_label": "Economía & Mercados",
-      "headline": "Cancillería reprende a embajador Ergas por dichos sobre Trump",
-      "url": "http://www.df.cl/economia-y-politica/gobierno/la-moneda-le-quita-el-piso-al-embajador-ergas-tras-adulacion-a-trump",
-      "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: La Cancillería chilena reprendió al embajador Ergas tras sus polémicas declaraciones de adulación hacia Donald Trump. El Ejecutivo debió salir a aclarar su postura en política exterior frente al revuelo generado.",
-      "tribuna": "¡Se mandó un autogol diplomático el embajador! Ahora en La Moneda andan apagando el incendio con balde de agua.",
+      "headline": "Petróleo sube ante reportes de posibles nuevos ataques de Trump a Irán",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "date": "31/12/2026",
+      "formal": "Publicado el 31/12/2026: Los futuros de crudo Brent y WTI registraron alzas tras informaciones sobre una inminente escalada militar en Medio Oriente. Los mercados reaccionan con volatilidad ante la incertidumbre geopolítica.",
+      "tribuna": "El barril sube y a todos nos duele el bolsillo en la bencinera. ¡Qué manera de empezar el año con el alma en un hilo por culpa de los políticos!",
       "image": ""
     },
     {
       "category": "economia",
       "category_label": "Economía & Mercados",
-      "headline": "Desocupación baja al 10% y repunta el empleo",
-      "url": "http://www.df.cl/economia-y-politica/macro/mercado-laboral-sigue-presion-tasa-de-desempleo-llega-a-9-7-y-las",
-      "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: El INE reportó que la tasa de desocupación descendió al 9,7%, acompañada de un repunte del 0,3% en la creación de puestos de trabajo anuales. Pese a la mejora, los analistas mantienen la cautela sobre la estabilidad del mercado.",
-      "tribuna": "Los números bajan un poquito en el papel, pero la calle sigue sintiendo la misma presión para llegar a fin de mes.",
-      "image": ""
-    },
-    {
-      "category": "economia",
-      "category_label": "Economía & Mercados",
-      "headline": "Bci Group arma su nuevo equipo ejecutivo",
-      "url": "http://www.df.cl/mercados/banca-fintech/bci-group-comienza-a-armar-el-equipo-que-acompanara-a-eugenio-von-chrismar",
-      "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: Bci Group integró a José Luis Ibaibarriaga en Finanzas junto a nuevos fichajes para investor relations y gestión de capital. Este equipo acompañará a Eugenio von Chrismar en la consolidación del nuevo holding.",
-      "tribuna": "Los capos de la banca mueven las fichas arriba mientras nosotros seguimos esperando que bajen las tasas de los créditos.",
-      "image": ""
-    },
-    {
-      "category": "economia",
-      "category_label": "Economía & Mercados",
-      "headline": "Luz verde a parque energético de US$ 750 millones en Taltal",
-      "url": "http://www.df.cl/regiones/antofagasta/empresas/portuguesa-edp-obtiene-luz-verde-ambiental-para-parque-energetico-de-us",
-      "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: La portuguesa EDP obtuvo la aprobación ambiental para construir un gigantesco parque eólico y solar en Taltal. El proyecto contempla una inversión de US$ 750 millones y almacenamiento masivo desde 2027.",
-      "tribuna": "Al fin una inversión gigante que promete hartos puestos de pega en el norte, ojalá no quede solo en promesas de papel.",
-      "image": ""
-    },
-    {
-      "category": "economia",
-      "category_label": "Economía & Mercados",
-      "headline": "Bolivia registra la moneda más devaluada del mundo en 2026",
+      "headline": "Bolivia sufre la mayor depreciación mundial de su moneda en 2026",
       "url": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo",
       "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: La moneda de Bolivia sufrió la mayor depreciación a nivel global durante este 2026. Esta crisis refleja el paso de años de bonanza a un escenario de profunda inflación y recesión económica.",
-      "tribuna": "Lo que pasa al otro lado de la cordillera da susto; cuando la plata pierde valor, los únicos que sufren son los de abajo.",
+      "formal": "Publicado el 30/12/2026: La economía boliviana experimentó un profundo deterioro marcado por inflación, escasez de divisas y recesión. Esto pone fin a años de aparente bonanza y desata fuertes presiones sociales.",
+      "tribuna": "La plata ya no vale nada y la gente común sufre para comprar lo básico. Los discursos oficiales no tapan la tremenda crisis que se vive en la calle.",
       "image": ""
+    },
+    {
+      "category": "economia",
+      "category_label": "Economía & Mercados",
+      "headline": "Pentágono advierte que China ensayó tácticas para bloquear a EE. UU. en Taiwán",
+      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "date": "31/12/2026",
+      "formal": "Publicado el 31/12/2026: Un informe oficial detalla que el ejército chino ha practicado operaciones para impedir la intervención norteamericana ante un hipotético conflicto. La tensión geopolítica en el Pacífico sigue escalando a niveles críticos.",
+      "tribuna": "Estos gigantes se pelean por el poder global y los mercados tiemblan enteros. Al final somos los ciudadanos de a pie los que pagamos los platos rotos.",
+      "image": ""
+    },
+    {
+      "category": "economia",
+      "category_label": "Economía & Mercados",
+      "headline": "América Latina se divide políticamente tras el ataque de EE. UU. a Cuba",
+      "url": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o",
+      "date": "30/12/2026",
+      "formal": "Publicado el 30/12/2026: La ofensiva militar ejecutada por Washington revivió antiguos alineamientos ideológicos en la región. Gobiernos y analistas debaten sobre las repercusiones diplomáticas de esta intromisión.",
+      "tribuna": "La misma historia de siempre con el imperialismo metiendo la cola en nuestra región. Los gobernantes se pelean por ideologías mientras la economía regional sigue por el suelo.",
+      "image": ""
+    },
+    {
+      "category": "economia",
+      "category_label": "Economía & Mercados",
+      "headline": "Corea del Sur cierra el año sin autorizar ninguna adopción internacional",
+      "url": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo",
+      "date": "31/12/2026",
+      "formal": "Publicado el 31/12/2026: Escándalos recientes de irregularidades administrativas obligaron al gobierno asiático a congelar los procesos de salida de menores. La medida busca transparentar un sistema fuertemente cuestionado por la opinión pública.",
+      "tribuna": "Pasaron de exportar bebés a cerrar la puerta por completo debido a la corrupción institucional. Qué triste que los trámites burocráticos jueguen con la vida de los niños.",
+      "image": ""
+    },
+    {
+      "category": "chile",
+      "category_label": "Fútbol Chileno",
+      "headline": "Universidad Católica abrocha el fichaje internacional de Martín Gómez",
+      "url": "https://www.ole.com.ar/futbol-ascenso/primerab-realpilar-ascenso-universidadcatolica_0_JjVtDfdGEO.html",
+      "date": "30/12/2026",
+      "formal": "Publicado el 30/12/2026: El cuadro cruzado acordó la adquisición definitiva de la ficha del volante argentino procedente de Real Pilar hasta 2029. La institución busca renovar su mediocampo con proyección a largo plazo.",
+      "tribuna": "Por fin se traen a una apuesta interesante desde el ascenso argentino. Ojalá el cabro rinda y no sea otro paquete más que venga a puro pasear a San Carlos.",
+      "image": "https://www.ole.com.ar/images/2026/12/30/_4HNDjXfa_1200x630__1.jpg"
     },
     {
       "category": "chile",
@@ -57,154 +67,144 @@
       "headline": "Sifup denuncia a Colo Colo por grave incumplimiento laboral",
       "url": "https://www.latercera.com/el-deportivo/noticia/grave-incumplimiento-laboral-el-sifup-denuncia-a-colo-colo/",
       "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: El Sifup, presidido por Luis Marín, denunció formalmente a Colo Colo por no cumplir obligaciones financieras con jugadores que dejaron el club. La entidad gremial exige respuestas inmediatas de la dirigencia alba.",
-      "tribuna": "¡Los dirigentes se llenan la boca hablando de proyectos y le tacañean el sueldo a los jugadores! Qué vergüenza.",
+      "formal": "Publicado el 30/12/2026: El organismo gremial liderado por Luis Marín acusó a los albos de no honrar compromisos económicos con futbolistas que abandonaron el club. La dirigencia enfrenta un nuevo flanco judicial y mediático.",
+      "tribuna": "Siempre pasa lo mismo con los dirigentes chantas que administran mal los clubes grandes. Juegan con la plata y el trabajo de los profesionales sin importarles nada.",
       "image": "https://www.latercera.com/resizer/v2/T4CHZUNI7FC2LHZFBFTB2PB7WY.jpg?auth=cd16a0ba36cebf38c9eaf7184b056b766b99bbf69c5618a6c536a553ad61a579&smart=true&width=6720&height=4480"
     },
     {
       "category": "chile",
       "category_label": "Fútbol Chileno",
-      "headline": "Diego Valdés se suma como refuerzo estelar de Colo Colo",
+      "headline": "Diego Valdés se suma como nuevo refuerzo estelar de Colo Colo",
       "url": "https://www.latercera.com/el-deportivo/noticia/diego-valdes-llega-a-acuerdo-con-colo-colo-y-se-somete-a-examenes-para-firmar-por-los-albos/",
       "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: El volante Diego Valdés acordó su incorporación a Colo Colo tras finalizar su vínculo con Vélez Sarsfield. El mediocampista ya se sometió a los exámenes médicos de rigor para sumarse al Cacique.",
-      "tribuna": "Llega con cartel de figura, ojalá no le pese la camiseta y rinda desde el primer minuto en la Ruca.",
+      "formal": "Publicado el 30/12/2026: El volante nacional superó sus diferencias contractuales con Vélez Sarsfield y selló su arribo al Cacique. Tras someterse a los exámenes médicos, se pondrá a disposición del cuerpo técnico.",
+      "tribuna": "Buen fichaje para darle jerarquía al mediocampo albo en la próxima Copa Libertadores. Esperemos que venga con ritmo y no a puro cobrar el sueldo alto.",
       "image": "https://www.latercera.com/resizer/v2/YEK7PCUWQZDO5HUCIEWFDNR4T4.jpg?auth=d84845f75ddaf4ae37470feb91c552fd040fa3ac0a16f22681822f9e53992a24&smart=true&width=1440&height=1800"
-    },
-    {
-      "category": "chile",
-      "category_label": "Fútbol Chileno",
-      "headline": "Matías Palavecino deja la UC y sigue su carrera en el extranjero",
-      "url": "https://www.latercera.com/el-deportivo/noticia/sigue-la-poda-en-la-uc-matias-palavecino-continuara-su-carrera-en-el-extranjero/",
-      "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: El volante Matías Palavecino continuará su carrera deportiva fuera de Chile tras una nueva etapa de reestructuración en Universidad Católica. El jugador descartó ofertas locales para emigrar al fútbol internacional.",
-      "tribuna": "Sigue la limpieza total en San Carlos. Los cruzados necesitan renovar el plantel urgente si quieren pelear arriba.",
-      "image": "https://www.latercera.com/resizer/v2/65ZYMHQFZBD3JCAWFVKSE6IWQY.jpg?auth=2efa99967594f73f6b1b5fc81df92fc1e3715d06937c1ba4665a62008fd4ad95&smart=true&width=3918&height=2612"
     },
     {
       "category": "argentina",
       "category_label": "Fútbol Argentino",
-      "headline": "Luis Suárez estira su magia y renovaría con Inter Miami",
+      "headline": "River Plate acelera gestiones para armar un plantel copero",
+      "url": "https://www.ole.com.ar/river-plate/river-leonardoponzio-mateoretegui-alexarce-copalibertadores-nicolastagliafico-alvaromontoro_0_IaL5OmIxw5.html",
+      "date": "30/12/2026",
+      "formal": "Publicado el 30/12/2026: Leonardo Ponzio y la directiva millonaria buscan cerrar incorporaciones de jerarquía en defensa y ofensiva. El gran objetivo institucional es pelear con todo la Copa Libertadores 2027.",
+      "tribuna": "Hay que reforzarse bien porque el año pasado dimos pena en los partidos clave. La exigencia en River es ganar todo y la dirigencia no puede fallar ahora.",
+      "image": "https://www.ole.com.ar/images/2026/12/30/Ri4RBbxW7_1200x630__1.jpg"
+    },
+    {
+      "category": "argentina",
+      "category_label": "Fútbol Argentino",
+      "headline": "Luis Suárez está muy cerca de renovar con Inter Miami por un año más",
       "url": "https://www.ole.com.ar/mls/inter-miami/suarez-rato-pistolero-renovaria-vinculo-inter-miami_0_1dw8Y5aasI.html",
       "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: El delantero uruguayo Luis Suárez, próximo a cumplir 40 años, está muy cerca de extender su contrato con el Inter Miami. Las Garzas confían en retener al Pistolero por una temporada más.",
-      "tribuna": "Este tipo juega con una pierna y las manda a guardar igual. ¡Una leyenda viviente que no se quiere retirar nunca!",
+      "formal": "Publicado el 30/12/2026: El delantero uruguayo, próximo a cumplir 40 años, negocia los últimos detalles para estirar su estadía en la MLS junto a Lionel Messi. Su cuota goleadora sigue siendo clave para el equipo estadounidense.",
+      "tribuna": "El Pistolero se niega a jubilarse y sigue facturando goles a puro talento puro. Aunque corra poco, adentro del área sigue siendo un zorro viejo temible.",
       "image": "https://www.ole.com.ar/images/2026/09/16/aa3yQforG_1200x630__1.jpg"
     },
     {
       "category": "argentina",
       "category_label": "Fútbol Argentino",
-      "headline": "Cristian Tarragona se marcha libre de Unión tras polémica salida",
-      "url": "https://www.ole.com.ar/futbol-primera/cristiantarragona-union-luisspahn-tatengue-diegodabove-leonardomadelon-primeradivision-santafe_0_ptZjGu1n6M.html",
+      "headline": "La insólita confusión del Chacho Coudet en su presentación en el Elche",
+      "url": "https://www.ole.com.ar/futbol-internacional/insolita-confusion-chacho-coudet-presentacion-dt-elche_0_NpTwcKRPFL.html",
       "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: El delantero Cristian Tarragona dejó de pertenecer a Unión de Santa Fe tras rechazar la oferta directiva. El goleador se marchó como agente libre luego de tensiones con la cúpula del club tatengue.",
-      "tribuna": "Se fue por la puerta trasera y dejando plantados a todos. Los hinchas de Unión están furiosos con la dirigencia y el jugador.",
-      "image": "https://www.ole.com.ar/images/2025/06/17/Trm1X_dIT_1200x630__1.jpg"
-    },
-    {
-      "category": "argentina",
-      "category_label": "Fútbol Argentino",
-      "headline": "Carlos Matheu asume como nuevo director técnico de Banfield",
-      "url": "https://www.ole.com.ar/banfield/carlos-matheu-banfield-independiente_0_uF2Jrn2H4A.html",
-      "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: Carlos Matheu fue presentado oficialmente como el flamante entrenador de Banfield para la próxima temporada. El exzaguero tendrá así su primera experiencia dirigiendo a un equipo en la máxima categoría.",
-      "tribuna": "Apuesta brava del Taladro con un técnico joven que recién empieza. Ojalá le den tiempo para armar su proyecto.",
-      "image": "https://www.ole.com.ar/images/2026/12/30/5Cx94G8BX_1200x630__1.jpg"
+      "formal": "Publicado el 30/12/2026: Durante su primera rueda de prensa como DT del cuadro español, Eduardo Coudet nombró por error al Alavés, su anterior club. El chasco rápidamente se viralizó en todas las redes sociales.",
+      "tribuna": "Jajaja, el Chacho es un personaje total y estas cosas solo le pasan a él. Lo importante es que saque al equipo del fondo con esa energía loca que tiene.",
+      "image": "https://www.ole.com.ar/images/2026/12/30/NAQRuWeEv_1200x630__1.jpg"
     },
     {
       "category": "italia",
       "category_label": "Fútbol Italiano",
-      "headline": "Mario Hermoso renueva su contrato con la Roma hasta 2028",
+      "headline": "Genoa concreta la incorporación a préstamo del delantero Lorenzo Lucca",
+      "url": "https://football-italia.net/official-genoa-sign-lucca-from-napoli/",
+      "date": "30/12/2026",
+      "formal": "Publicado el 30/12/2026: El conjunto genovés oficializó la llegada temporal del atacante procedente del Napoli con opción de compra. Buscan variantes ofensivas para asegurar la permanencia en la Serie A.",
+      "tribuna": "Buena movida para el Genoa que necesitaba altura y presencia en el área rival. A ver si Lucca aprovecha los minutos que en Napoli ni le daban.",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/09/Lorenzo-Lucca.jpg"
+    },
+    {
+      "category": "italia",
+      "category_label": "Fútbol Italiano",
+      "headline": "Mario Hermoso extiende su vínculo con la Roma hasta junio de 2028",
       "url": "https://football-italia.net/official-hermoso-signs-new-roma-deal/",
       "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: El club Giallorossi confirmó oficialmente la extensión del contrato de Mario Hermoso hasta junio de 2028. El defensor español se ha convertido en una pieza fundamental en la retaguardia romana.",
-      "tribuna": "¡Excelente movida de la Roma! Asegurar al fondo de la cancha da una tranquilidad tremenda para pelear arriba.",
+      "formal": "Publicado el 30/12/2026: La dirigencia romanista confirmó la renovación contractual del defensor español por dos temporadas más. Se consolida así como una pieza fundamental en la estructura defensiva del equipo capitalino.",
+      "tribuna": "Renovación justa para un central que se ganó el cariño de la hinchada a puro huevo. En la defensa de la Roma es de lo poco rescatable.",
       "image": "https://icdn.football-italia.net/wp-content/uploads/2026/11/Mario-Hermoso-celebrate.jpg"
     },
     {
       "category": "italia",
       "category_label": "Fútbol Italiano",
-      "headline": "Massimo Mauro defiende a Massimiliano Allegri tras duras críticas",
-      "url": "https://football-italia.net/former-napoli-midfielder-defends-allegri/",
+      "headline": "Directiva del Como destaca el liderazgo y rechazo de ofertas a Cesc Fàbregas",
+      "url": "https://football-italia.net/como-chief-big-clubs-chased-fabregas/",
       "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: El exmediocampista Massimo Mauro salió en defensa del técnico Massimiliano Allegri. Según su análisis, el estratega italiano ha sido defraudado por el bajo rendimiento de sus jugadores clave en la cancha.",
-      "tribuna": "Siempre es más fácil echarle la culpa al DT, pero en la cancha los que corren y se farrean los goles son los futbolistas.",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/11/McTominay-De-Bruyne.jpg"
-    },
-    {
-      "category": "italia",
-      "category_label": "Fútbol Italiano",
-      "headline": "La millonaria y cuestionada tarifa de los árbitros en la Serie A",
-      "url": "https://football-italia.net/how-much-do-serie-a-referees-earn/",
-      "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: Un juez principal en la Serie A puede percibir hasta 170.000 euros anuales por su labor en el campo. Sin embargo, el informe detalla el alto costo económico y profesional que los árbitros pagan tras cometer errores graves.",
-      "tribuna": "Ganan un sueldo envidiable, pero con la cantidad de papelones que se mandan cada fin de semana, hasta caro sale el VAR.",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/05/Serie-A-ref-board.jpg"
+      "formal": "Publicado el 30/12/2026: Desde la directiva del Como aseguraron que importantes clubes europeos tantearon al estratega español, pero este decidió continuar su proyecto. Su método de trabajo genera elogios en todo el Calcio.",
+      "tribuna": "Cesc es un adelantado y este proyecto en el Como huele muy bien. Si sigue así, en cualquier momento se lo pelean los gigantes de Europa.",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2024/05/Osian-Roberts-Como.jpg"
     },
     {
       "category": "brasil",
       "category_label": "Fútbol Brasileño",
-      "headline": "Botafogo anuncia una profunda limpia y despide a cinco futbolistas",
-      "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/botafogo-anuncia-as-saidas-de-allan-edenilson-junior-santos-marcal-e-tiquinho-soares.ghtml",
-      "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: Botafogo oficializó la salida de cinco jugadores emblemáticos al finalizar sus respectivos contratos. Entre las bajas destacan nombres pesados como Tiquinho Soares y Júnior Santos tras una temporada decepcionante.",
-      "tribuna": "¡Se acabó la paciencia en Río! Después del año horrible que hicieron, era obvio que iban a rodar cabezas.",
-      "image": "https://s2-ge.glbimg.com/zCU1-IwWSAtvkJfPukbBtgjd5jY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/n/y/CKKZF0RDGM6070UDIm0g/60.jpg"
+      "headline": "Fluminense pacta la millonaria venta de Riquelme al Red Bull Bragantino",
+      "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/31/veja-quanto-o-fluminense-recebera-pela-venda-de-riquelme-ao-bragantino.ghtml",
+      "date": "31/12/2026",
+      "formal": "Publicado el 31/12/2026: El club carioca acordó los términos económicos para traspasar a su joven promesa al equipo paulista. La inyección financiera servirá para sanear las cuentas del club de cara al próximo Brasileirao.",
+      "tribuna": "Venden joyas por plata fresca antes de que se devalúen en el mercado local. El Bragantino compra a todo el mundo a golpe de chequera empresarial.",
+      "image": "https://s2-ge.glbimg.com/GAI_XpsnHnrVJLWPxEYhD4PQ7hg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/e/i9NFdBRauA7CyXQI3BQQ/20-22-.jpg"
     },
     {
       "category": "brasil",
       "category_label": "Fútbol Brasileño",
-      "headline": "Cade recomienda negociar de forma centralizada los derechos del Brasileirão",
-      "url": "https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2026/12/30/cade-recomenda-negociacao-centralizada-por-um-agente-nos-direitos-de-transmissao-do-brasileirao.ghtml",
-      "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: El Consejo Administrativo de Defensa Económica aprobó con condiciones una propuesta para centralizar los derechos televisivos del torneo. La medida busca equilibrar los ingresos económicos entre los clubes de la Serie A.",
-      "tribuna": "Ya era hora de ordenar el gallinero con la tele; los grandes se llevaban toda la torta y los chicos apenas veían las migajas.",
-      "image": "https://s2-ge.glbimg.com/LzYPFhpM75X7cQCxyehU-BcAy14=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/z/VrWv3WSXOco01N3JgPiA/fffffffff.v1.jpg"
+      "headline": "Botafogo cierra un año caótico coronado con un doloroso descenso",
+      "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/31/retrospectiva-2026-botafogo-vive-caos-administrativo-e-queda-livre-culmina-rebaixamento-no-brasileiro.ghtml",
+      "date": "31/12/2026",
+      "formal": "Publicado el 31/12/2026: Una inestabilidad dirigencial crónica y una pésima campaña deportiva decretaron la pérdida de categoría del Fogão. Los hinchas despiden el año con profunda frustración y exigiendo cambios radicales.",
+      "tribuna": "De tocar el cielo a estrellarse contra el suelo por culpa de dirigentes ineptos. Qué manera de arruinar a un club gigante con peleas de oficina.",
+      "image": ""
     },
     {
       "category": "brasil",
       "category_label": "Fútbol Brasileño",
-      "headline": "Vasco da Gama presenta la lista oficial de inscritos para la Copinha 2027",
-      "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/30/vasco-divulga-lista-de-inscritos-para-a-copinha-de-2027-veja-relacionados.ghtml",
-      "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: El club Cruzmaltino publicó la nómina de juveniles que disputarán la tradicional Copa São Paulo de Futebol Júnior en 2027. La institución busca potenciar nuevas joyas desde sus divisiones inferiores.",
-      "tribuna": "La fábrica de talentos no para nunca en Brasil. Todos pendientes de la Copinha para ver quién será la próxima gran venta.",
-      "image": "https://s2-ge.glbimg.com/YBntS33xgt06Mv4sSndYXEAwUPA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/X/Mwu29CS8CpxcVgl9zpaQ/hae-75xwoaecjrf.jpg"
+      "headline": "Anderson Talisca cierra el año con números letales en el fútbol internacional",
+      "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/31/talisca-emplaca-oito-gols-em-10-jogos-e-termina-ano-com-27-anotados-trabalho-dando-resultado.ghtml",
+      "date": "31/12/2026",
+      "formal": "Publicado el 31/12/2026: El atacante brasileño coronó una gran temporada alcanzando los 27 tantos oficiales tras un cierre arrollador con ocho goles en diez partidos. Su rendimiento ratifica su vigencia goleadora lejos de su país.",
+      "tribuna": "El negro Talisca hace rato que debió tener más oportunidades en la selección. Afuera mete goles como si fuera un entrenamiento y acá ni lo pescan.",
+      "image": "https://s2-ge.glbimg.com/JdiOpgiNMyQTebeRbaIZqIGgo1I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/I/AU2HZGRBiTiB6R5mno9A/colagem-1798676947918.jpg"
     },
     {
       "category": "mis_equipos",
       "category_label": "AC Milan & Palestino",
-      "headline": "Francesco Camarda prioriza seguir en la Serie A ante el interés extranjero",
-      "url": "https://football-italia.net/camarda-favours-serie-a-as-milan-face-decision/",
+      "headline": "AC Milan evalúa el futuro de Francesco Camarda ante ofertas del extranjero",
+      "url": "https://football-italia.net/camarda-favours-serie-as-milan-face-decision/",
       "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: El joven delantero Francesco Camarda prefiere continuar su desarrollo futbolístico en Italia antes de aceptar ofertas del exterior. La directiva del AC Milan enfrenta una decisión crucial sobre el futuro inmediato de su gran promesa.",
-      "tribuna": "¡No me lo toquen! Este cabro tiene pasta de crack absoluto y el Milan tiene que blindarlo en San Siro para toda la vida.",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Camarda-joy.jpg"
+      "formal": "Publicado el 30/12/2026: El joven delantero rossonero prioriza continuar su desarrollo competitivo en la Serie A antes de emigrar. La directiva milanista debe definir una estrategia clara para blindar a su máxima joya de cantera.",
+      "tribuna": "¡No me toquen a Camarda, maldita sea! Ese cabro tiene que ser la bandera del Milan por los próximos diez años y no lo pueden dejar volar tan rápido.",
+      "image": ""
     },
     {
       "category": "mis_equipos",
       "category_label": "AC Milan & Palestino",
-      "headline": "El Milan planifica el futuro de sus jóvenes talentos ofensivos",
-      "url": "https://football-italia.net/camarda-favours-serie-a-as-milan-face-decision/",
+      "headline": "Palestino planifica su plantel internacional con la mira puesta en la gloria",
+      "url": "https://www.latercera.com/el-deportivo/noticia/sigue-la-poda-en-la-uc-matias-palavecino-continuara-su-carrera-en-el-extranjero/",
       "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: La dirigencia rossonera evalúa las mejores opciones de crecimiento para sus joyas de la cantera. La prioridad del club es retener a sus máximas proyecciones frente a los sondeos de grandes chequeras europeas.",
-      "tribuna": "Los hinchas del Milan ya estamos chata de que nos roben los talentos jóvenes. ¡Hay que armar un equipazo alrededor de los muchachos de la casa!",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Camarda-joy.jpg"
+      "formal": "Publicado el 30/12/2026: El Tino Tino ajusta piezas estratégicas en su estructura deportiva para afrontar los desafíos coperos del próximo año. La gerencia busca refuerzos con ADN competitivo y buen pie.",
+      "tribuna": "Vamos con todo este año, mi querido Tino. Con esfuerzo y buen fútbol hay que amargarle la fiesta a los grandes de siempre en todas las canchas.",
+      "image": "https://www.latercera.com/resizer/v2/65ZYMHQFZBD3JCAWFVKSE6IWQY.jpg?auth=2efa99967594f73f6b1b5fc81df92fc1e3715d06937c1ba4665a62008fd4ad95&smart=true&width=3918&height=2612"
     },
     {
       "category": "mis_equipos",
       "category_label": "AC Milan & Palestino",
-      "headline": "San Siro define la hoja de ruta para el mercado invernal",
-      "url": "https://football-italia.net/camarda-favours-serie-a-as-milan-face-decision/",
+      "headline": "Milan define su política de fichajes invernales para salvar la temporada",
+      "url": "https://football-italia.net/camarda-favours-serie-as-milan-face-decision/",
       "date": "30/12/2026",
-      "formal": "Publicado el 30/12/2026: La secretaría técnica del AC Milan analiza las incorporaciones y salidas necesarias para potenciar el plantel. La dirección deportiva busca equilibrar la plantilla sin descuidar la cantera.",
-      "tribuna": "Ojalá los directivos se pongan las pilas este mercado y traigan lo que falta, porque con puras promesas no se gana el Scudetto.",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Camarda-joy.jpg"
+      "formal": "Publicado el 30/12/2026: La cúpula directiva del club rossonero analiza el mercado de fichajes para dotar al cuerpo técnico de variantes tácticas. El rendimiento irregular obliga a realizar incorporaciones quirúrgicas.",
+      "tribuna": "La dirigencia del Milan siempre nos hace sufrir en cada mercado con sus compras ratas. Necesitamos jerarquía de verdad si queremos pelear arriba de nuevo.",
+      "image": ""
     },
     {
       "category": "fichajes",
       "category_label": "Fichajes & Rumores",
-      "headline": "Besiktas se acerca al fichaje del defensa Amir Rrahmani",
+      "headline": "Besiktas acelera las negociaciones para fichar al defensa Amir Rrahmani",
       "url": "https://football-italia.net/besiktas-close-in-on-deal-for-napoli-rrahmani/",
       "date": "30/12/2026",
       "player_name": "Amir Rrahmani",
@@ -216,7 +216,7 @@
     {
       "category": "fichajes",
       "category_label": "Fichajes & Rumores",
-      "headline": "Genoa concreta la llegada a préstamo del delantero Lorenzo Lucca",
+      "headline": "Genoa oficializa la contratación a préstamo del atacante Lorenzo Lucca",
       "url": "https://football-italia.net/official-genoa-sign-lucca-from-napoli/",
       "date": "30/12/2026",
       "player_name": "Lorenzo Lucca",
@@ -228,26 +228,26 @@
     {
       "category": "fichajes",
       "category_label": "Fichajes & Rumores",
-      "headline": "Palmeiras pone la mira en David Neres para reforzar su ataque",
-      "url": "https://football-italia.net/palmeiras-want-napolis-david-neres-anderson/",
+      "headline": "Mario Hermoso sella su continuidad en la Roma firmando hasta 2028",
+      "url": "https://football-italia.net/official-hermoso-signs-new-roma-deal/",
       "date": "30/12/2026",
-      "player_name": "David Neres",
-      "from_club": "Napoli",
-      "to_club": "Palmeiras",
-      "transfer_status": "RUMOR",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Allegri-David-Neres.jpg"
+      "player_name": "Mario Hermoso",
+      "from_club": "Roma",
+      "to_club": "Roma",
+      "transfer_status": "OFICIAL",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/11/Mario-Hermoso-celebrate.jpg"
     },
     {
       "category": "fichajes",
       "category_label": "Fichajes & Rumores",
-      "headline": "Botafogo abrocha la contratación del delantero Túlio Eduardo",
-      "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/botafogo-anuncia-a-contratacao-do-atacante-tulio-eduardo.ghtml",
+      "headline": "River Plate busca abrochar refuerzos estelares para la Copa Libertadores",
+      "url": "https://www.ole.com.ar/river-plate/river-leonardoponzio-mateoretegui-alexarce-copalibertadores-nicolastagliafico-alvaromontoro_0_IaL5OmIxw5.html",
       "date": "30/12/2026",
-      "player_name": "Túlio Eduardo",
-      "from_club": "Origen por confirmar",
-      "to_club": "Botafogo",
-      "transfer_status": "OFICIAL",
-      "image": "https://s2-ge.glbimg.com/q2gi2zIXrnaentbxeDZNWKjfjIE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/L/u2FTNzTAaVGKqNujDXoA/55452758955-21cab031fc-k.jpg"
+      "player_name": "Mateo Retegui",
+      "from_club": "Agente libre",
+      "to_club": "River Plate",
+      "transfer_status": "RUMOR",
+      "image": "https://www.ole.com.ar/images/2026/12/30/Ri4RBbxW7_1200x630__1.jpg"
     }
   ]
 }
