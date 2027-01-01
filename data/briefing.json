@@ -1,14 +1,34 @@
 {
-  "updated_at": "01/01/2027 · 11:13 hrs (Chile)",
+  "updated_at": "01/01/2027 · 18:54 hrs (Chile)",
   "items": [
     {
       "category": "economia",
       "category_label": "Economía & Mercados",
-      "headline": "EEUU sube los aranceles a los automóviles canadienses",
+      "headline": "Los Bronces: Gobierno reporta 18 medidas terminadas",
+      "url": "http://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y",
+      "date": "01/01/2027",
+      "formal": "Publicado el 01/01/2027: El ministro de Minería, Daniel Mas, confirmó que la emergencia en la faena minera se encuentra más estable. Se han completado 18 medidas de mitigación pese al incremento en los deshielos.",
+      "tribuna": "Menos mal que se ponen las pilas con la seguridad ambiental. Ojalá cumplan de verdad y no quede todo en puras promesas de papel.",
+      "image": ""
+    },
+    {
+      "category": "economia",
+      "category_label": "Economía & Mercados",
+      "headline": "Tarifas eléctricas bajarán 4,6% en promedio",
+      "url": "http://www.df.cl/empresas/energia/tarifas-electricas-bajaran-4-6-en-promedio-desde-enero-pero-dos-regiones",
+      "date": "01/01/2027",
+      "formal": "Publicado el 01/01/2027: La disminución en las cuentas de luz pasará al 4,6% a nivel nacional tras incorporar los costos de transmisión. Sin embargo, dos regiones específicas registrarán alzas en sus boletas.",
+      "tribuna": "Al fin una buena noticia para el bolsillo, aunque habrá que ver la letra chica. Seguro que esas dos regiones castigadas somos los mismos de siempre.",
+      "image": ""
+    },
+    {
+      "category": "economia",
+      "category_label": "Economía & Mercados",
+      "headline": "EE.UU. sube aranceles a automóviles canadienses",
       "url": "http://www.df.cl/internacional/economia/eeuu-sube-los-aranceles-a-los-automoviles-canadienses-y-china-amenaza-con",
       "date": "01/01/2027",
-      "formal": "Publicado el 01/01/2027: Washington elevó al 35% los aranceles a vehículos y componentes canadienses. La medida reaviva las tensiones comerciales internacionales y provocó amenazas de represalias desde China.",
-      "tribuna": "¡Qué manera de empezar el año con guerra comercial! Al final los únicos que pagan los platos rotos somos los consumidores de a pie.",
+      "formal": "Publicado el 01/01/2027: Washington elevó al 35% los aranceles para vehículos y componentes procedentes de Canadá. Esta medida reaviva las tensiones comerciales internacionales y genera amenazas de represalias desde China.",
+      "tribuna": "Estos gallos juegan al monopolio con la economía mundial y los que pagan los platos rotos somos los consumidores. ¡Puro proteccionismo absurdo!",
       "image": ""
     },
     {
@@ -17,197 +37,177 @@
       "headline": "Las mejores y peores inversiones de 2026",
       "url": "http://www.df.cl/senal-df/senales-financieras/las-mejores-y-peores-inversiones-de-2026",
       "date": "01/01/2027",
-      "formal": "Publicado el 01/01/2027: Los mercados despidieron un 2026 positivo para la Bolsa. Esto ocurrió a pesar de las turbulencias generadas por las subidas de tipos de interés y la geopolítica.",
-      "tribuna": "Los expertos celebran sus ganancias mientras uno con suerte llega a fin de mes. Al menos la bolsa se salvó del desastre total.",
+      "formal": "Publicado el 01/01/2027: Los mercados financieros despidieron un 2026 positivo para la Bolsa. Esto ocurrió a pesar de las turbulencias generadas por las constantes subidas de tipos de interés y la geopolítica.",
+      "tribuna": "El año pasado fue una montaña rusa para la billetera. Hay que estar bien asesorado para no perder hasta la camisa en la bolsa.",
       "image": ""
     },
     {
       "category": "economia",
       "category_label": "Economía & Mercados",
-      "headline": "Kast refuerza llamado al sector privado a contratar en 2027",
-      "url": "http://www.df.cl/economia-y-politica/actualidad/kast-en-mensaje-de-fin-de-ano-reforzaba-llamado-al-sector-privado-a",
+      "headline": "Kast llama al sector privado a contratar en 2027",
+      "url": "http://www.df.cl/economia-y-politica/actualidad/kast-en-mensaje-de-fin-de-ano-refuerza-llamado-al-sector-privado-a",
       "date": "31/12/2026",
-      "formal": "Publicado el 31/12/2026: El mandatario sostuvo en su mensaje de fin de año que las reformas aprobadas en 2026 son los fundamentos para enfrentar el desempleo. Llamó al sector privado a impulsar nuevas contrataciones.",
-      "tribuna": "Ojalá los empresarios se pongan la mano en el corazón y contraten más. La cesantía en la calle se siente pesada y no aguanta más promesas.",
-      "image": ""
-    },
-    {
-      "category": "economia",
-      "category_label": "Economía & Mercados",
-      "headline": "Sonami suspende participación de Anglo American en medio de emergencia",
-      "url": "http://www.df.cl/empresas/mineria/sonami-suspende-la-participacion-de-anglo-american-en-el-gremio-en-medio-de",
-      "date": "31/12/2026",
-      "formal": "Publicado el 31/12/2026: La decisión fue acordada en sesión extraordinaria de directorio tras la emergencia ambiental en Los Bronces. Además, se convocó a la comisión ética del gremio minero.",
-      "tribuna": "Ya era hora de que les paren los carros a las mineras contaminantes. Siempre hacen lo que quieren con el medio ambiente.",
-      "image": ""
-    },
-    {
-      "category": "economia",
-      "category_label": "Economía & Mercados",
-      "headline": "Wall Street se tiñe de rojo por tensiones con Irán",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-vmgwn",
-      "date": "31/12/2026",
-      "formal": "Publicado el 31/12/2026: Los rendimientos del Tesoro saltaron y el dólar global se fortaleció en la última sesión del año. Los precios del petróleo se dispararon debido al conflicto geopolítico.",
-      "tribuna": "Siempre que hay guerra en Medio Oriente tiembla el mundo y sube la bencina acá. Qué rabia depender de estos conflictos lejanos.",
+      "formal": "Publicado el 31/12/2026: Durante su mensaje de fin de año, el mandatario instó a las empresas a impulsar la contratación laboral en 2027. Sostuvo que las reformas aprobadas el año anterior servirán de cimiento económico.",
+      "tribuna": "Ojalá las empresas se acuerden de contratar y no sigan apretando el cinturón a costa de la gente. Las estadísticas de desempleo duelen.",
       "image": ""
     },
     {
       "category": "chile",
       "category_label": "Fútbol Chileno",
-      "headline": "La UC pone sus ojos en Benjamín Kuscevic",
-      "url": "https://www.latercera.com/el-deportivo/noticia/la-uc-pone-sus-ojos-en-benjamin-kuscevic-tras-la-salida-definitiva-de-daniel-gonzalez/",
+      "headline": "Montreal anuncia la salida de Alexis Sánchez",
+      "url": "https://www.latercera.com/el-deportivo/noticia/acuerdo-mutuo-de-rescision-de-contrato-montreal-anuncia-la-salida-de-alexis-sanchez/",
       "date": "01/01/2027",
-      "formal": "Publicado el 01/01/2027: El defensor central no ha respondido a la última propuesta de renovación de Cruzados. En la precordillera ya evalúan opciones concretas para asegurar su reemplazo en la zaga.",
-      "tribuna": "Si vuelve Kuscevic la defensa de la Cato gana categoría internacional inmediata. Ojalá se concrete y no se nos caiga a última hora.",
-      "image": "https://www.latercera.com/resizer/v2/E53OHHLEQZFYVBNTQUNZ3W2Z74.png?auth=1913af4b5742ff30dc69cb4482342ac3e70230b719bfdfe5a66f09780aaa2927&smart=true&width=1920&height=1080"
+      "formal": "Publicado el 01/01/2027: El club canadiense oficializó la rescisión de contrato de mutuo acuerdo con el delantero chileno. El tocopillano finaliza así su breve etapa en la MLS.",
+      "tribuna": "Era cosa de tiempo para que se fuera de Canadá. Ahora que se venga a la U a romperla y hacer delirar a todo el estadio.",
+      "image": "https://www.latercera.com/resizer/v2/HZMZJ2H6JJANRJCP7ETPPJOVWI.png?auth=19b759ca3b93572f57aac02181cf87dda58416dd8519ea62f788e7c5401c0f76&smart=true&width=1302&height=897"
     },
     {
       "category": "chile",
       "category_label": "Fútbol Chileno",
-      "headline": "Norteamérica reacciona a la salida de Alexis Sánchez de Montreal",
-      "url": "https://www.latercera.com/el-deportivo/noticia/norteamerica-reacciona-a-la-salida-de-sanchez-la-breve-etapa-de-alexis-en-montreal-ha-llegado-a-su-fin/",
+      "headline": "Cruzados anuncia el arribo de Pablo Ruiz",
+      "url": "https://www.latercera.com/el-deportivo/noticia/la-uc-de-pellerano-se-sigue-armando-cruzados-anuncia-el-arribo-de-pablo-ruiz/",
       "date": "01/01/2027",
-      "formal": "Publicado el 01/01/2027: El tocopillano acordó la rescisión de su contrato con el cuadro canadiense tras una breve etapa. Universidad de Chile asoma fuertemente como su próximo destino deportivo.",
-      "tribuna": "¡Vuelve el Niño Maravilla a Chile! Si se pone la camiseta azul va a dejar la escoba en todo el campeonato nacional.",
-      "image": "https://www.latercera.com/resizer/v2/MFIFCANALRDSDB3XGDTT3TCVPI.jpg?auth=8d1a501514f068ebd5a643bedcdd5f2fe02d5a1b00472a598625a46232b0a748&smart=true&width=1080&height=693"
+      "formal": "Publicado el 01/01/2027: La Universidad Católica continúa reforzando su plantilla de cara a los desafíos de la temporada 2027. El equipo estudiantil confirmó oficialmente la incorporación del volante Pablo Ruiz.",
+      "tribuna": "Buen fichaje para darle más dinámica al mediocampo cruzado. Pellerano está armando un plantel competitivo y serio para pelear arriba.",
+      "image": "https://www.latercera.com/resizer/v2/AOXHRSLC7VE7TJA4ZUSK4X55TE.jfif?auth=33a6cd346b4c8cf5aa4c63c73097c62aff94dce46407b6fe816fc450c37f5e70&smart=true&width=1224&height=1311"
     },
     {
       "category": "chile",
       "category_label": "Fútbol Chileno",
-      "headline": "El Superclásico entre Colo Colo y la U ya tiene fecha",
-      "url": "https://www.latercera.com/el-deportivo/noticia/competencia-de-enero-a-diciembre-revisa-el-fixture-completo-de-la-liga-de-primera-2027/",
-      "date": "31/12/2026",
-      "formal": "Publicado el 31/12/2026: Se dio a conocer el fixture completo de la Liga de Primera 2027 que se disputará de enero a diciembre. Los hinchas ya pueden revisar el orden de todos los partidos del año.",
-      "tribuna": "Ya estoy contando los días para el Superclásico, ojalá este año el arbitraje no nos amargue la fiesta a los hinchas.",
-      "image": "https://www.latercera.com/resizer/v2/AYO5AWVODJEZRGNTQMS36Q2GAA.jpg?auth=561a7ebb45303e6886db4152d54daed369edf318f5746a7f766f9c83d0246db7&smart=true&width=2160&height=1440"
+      "headline": "Damián Pizarro es detenido tras accidente",
+      "url": "https://www.latercera.com/el-deportivo/noticia/damian-pizarro-es-detenido-tras-chocar-y-darse-a-la-fuga-en-penalolen/",
+      "date": "01/01/2027",
+      "formal": "Publicado el 01/01/2027: El delantero juvenil fue arrestado por Carabineros tras protagonizar un choque y darse a la fuga en la comuna de Peñalolén. El futbolista pasará a control de detención judicial.",
+      "tribuna": "No se puede creer la falta de criterio y profesionalismo de este cabro. Tienen la vida solucionada y se mandan estos numeritos inaceptables.",
+      "image": "https://www.latercera.com/resizer/v2/OSQAYSIZ5BFXFNKTWBHNOH7334.jpg?auth=7a3c3f29b38e43fb69ee702d9416b92ca035a6bdc0663632afc2d37c1d70eb98&smart=true&width=5697&height=3798"
     },
     {
       "category": "argentina",
       "category_label": "Fútbol Argentino",
-      "headline": "River agotó entradas para recibir a Messi e Inter Miami",
-      "url": "https://www.ole.com.ar/river-plate/river-plate-inter-miami-entradas_0_G0lHRCrtgn.html",
+      "headline": "Partidos que puede jugar River Plate en 2027",
+      "url": "https://www.ole.com.ar/river-plate/partidos-river-2027-fecha-dia-horario-rivales-competencias-agenda_0_Otd5RnQ6X0.html",
       "date": "01/01/2027",
-      "formal": "Publicado el 01/01/2027: River Plate recibirá al Inter Miami de Lionel Messi el próximo martes 19 de enero en el Monumental. Las localidades se agotaron en tiempo récord generando enorme expectativa.",
-      "tribuna": "Ver al mejor de la historia en el Monumental es un sueño hecho realidad para cualquier enfermo por la pelota. ¡Quien pudiera estar en esa cancha!",
-      "image": "https://www.ole.com.ar/images/2026/12/30/mqVUEZxdh_1200x630__1.jpg"
+      "formal": "Publicado el 01/01/2027: El calendario oficial para el Millonario contempla un mínimo de 39 encuentros si pierde siempre. En caso de llegar a todas las instancias decisivas, disputará hasta 63 partidos.",
+      "tribuna": "Qué locura de calendario le espera al Millonario este año. Los jugadores van a terminar muertos con tanto viaje y partido seguido.",
+      "image": "https://www.ole.com.ar/images/2027/01/01/Yyr1Y-q-c_1200x630__1.jpg"
     },
     {
       "category": "argentina",
       "category_label": "Fútbol Argentino",
-      "headline": "El increíble año de Villa como gran figura del Boca tricampeón",
-      "url": "https://www.ole.com.ar/boca-juniors/sebastianvilla-boca-marcelogallardo-juanromanriquelme-vascoarruabarrena-danielvila-independienterivadavia_0_FvxFLFVUKz.html",
+      "headline": "La dura situación de San Lorenzo sin refuerzos",
+      "url": "https://www.ole.com.ar/san-lorenzo/sanlorenzo-rubendarioinsua-pretemporada-marceloculotta-copasudamericana_0_SgBCOr2gNu.html",
       "date": "01/01/2027",
-      "formal": "Publicado el 01/01/2027: El extremo colombiano dejó atrás los conflictos judiciales y las críticas para convertirse en la carta clave de Boca. Su rendimiento fue fundamental para consolidar al equipo en la cima.",
-      "tribuna": "El fútbol siempre da revanchas insólitas, aunque a más de uno le cueste tragar saliva con este presente.",
-      "image": "https://www.ole.com.ar/images/2026/11/27/gCWQta97C_1200x630__1.jpg"
+      "formal": "Publicado el 01/01/2027: El Ciclón retomó los entrenamientos para arrancar la pretemporada con vistas al Apertura 2027. Enfrenta un panorama crítico marcado por inhibiciones, múltiples bajas y cero incorporaciones.",
+      "tribuna": "Da pena ver a un grande en esta situación tan abandonada por los dirigentes. Los hinchas siempre sufren las consecuencias de la pésima administración.",
+      "image": "https://www.ole.com.ar/images/2026/09/10/u9m6YAmhq_1200x630__1.jpg"
     },
     {
       "category": "argentina",
       "category_label": "Fútbol Argentino",
-      "headline": "Marcone se queda en el Rojo y renueva hasta 2027",
-      "url": "https://www.ole.com.ar/independiente/ivan-marcone-renovacion-contrato-diciembre-2027_0_Uxi6CYnlHS.html",
-      "date": "31/12/2026",
-      "formal": "Publicado el 31/12/2026: Tras varias semanas de incertidumbre y negociaciones complejas, el capitán extendió su vínculo con Independiente. Jugará su quinta temporada completa en Avellaneda.",
-      "tribuna": "Menos mal se quedó el capitán, era un pilar que el equipo no se podía dar el lujo de perder este año.",
-      "image": "https://www.ole.com.ar/images/2026/12/31/Gg1tX9_uP_1200x630__1.jpg"
+      "headline": "Decisión de Arruabarrena con los retornos en Boca",
+      "url": "https://www.ole.com.ar/boca-juniors/fuerte-decision-arruabarrena-jugadores-vuelven-prestamo_0_6BxeIlbFQI.html",
+      "date": "01/01/2027",
+      "formal": "Publicado el 01/01/2027: A pocas horas de iniciar los trabajos de pretemporada, el técnico definió el futuro de los futbolistas que regresan de sus préstamos. El estipuló quiénes serán tenidos en cuenta.",
+      "tribuna": "El Vasco no anda con vueltas a la hora de armar el plantel xeneize. O te pones las pilas en la pretemporada o te buscas club rápido.",
+      "image": "https://www.ole.com.ar/images/2026/12/02/GuU6OPdv6_1200x630__1.jpg"
     },
     {
       "category": "italia",
       "category_label": "Fútbol Italiano",
-      "headline": "Como descarta la venta de Ramón al Arsenal o Chelsea",
-      "url": "https://football-italia.net/como-rule-out-ramon-sale-buyback/",
-      "date": "31/12/2026",
-      "formal": "Publicado el 31/12/2026: El club italiano ha decidido no vender a Jacobo Ramón durante el mercado de enero a pesar del fuerte interés de la Premier League. El jugador se mantiene enfocado en su club actual.",
-      "tribuna": "Bien por el Como, hay que retener a las joyas y no venderlas a la primera chequera británica que aparezca.",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Jacobo-Ramon-celebrate.jpg"
+      "headline": "Lazio: Reseña 2026 de Gattuso a la gloria",
+      "url": "https://football-italia.net/lazio-2026-in-review-gattuso-turns-crisis/",
+      "date": "01/01/2027",
+      "formal": "Publicado el 01/01/2027: El año 2026 para la Lazio comenzó con un estadio Olímpico vacío y profundo desconcierto institucional. Gennaro Gattuso logró transformar la crisis deportiva en una campaña de lucha por títulos.",
+      "tribuna": "Gattuso tiene unos huevos gigantes para levantar a cualquier equipo muerto. Los hinchas pasaron de las lágrimas a festejar como locos.",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/04/Maurizio-Sarri-glance.jpg"
     },
     {
       "category": "italia",
       "category_label": "Fútbol Italiano",
-      "headline": "Lazio rechaza millonaria oferta de 40 millones por Isaksen",
-      "url": "https://football-italia.net/lazio-reject-e40m-isaksen-offer-premier-league/",
-      "date": "31/12/2026",
-      "formal": "Publicado el 31/12/2026: La directiva romana decidió rechazar una propuesta formal procedente de la Premier League valuada en 40 millones de euros. Varios clubes ingleses siguen de cerca su situación.",
-      "tribuna": "Hicieron bien en trancar la puerta, 40 palos es plata pero a mitad de temporada desarmas al equipo.",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Isaksen-hurray.jpg"
+      "headline": "Napoli: El difícil año centenario sin Conte",
+      "url": "https://football-italia.net/napoli-2026-in-review-contes-exit-centenary/",
+      "date": "01/01/2027",
+      "formal": "Publicado el 01/01/2027: La celebración del centenario del Napoli estuvo lejos de ser una fiesta ideal durante el año 2026. La salida inesperada de Antonio Conte marcó un período de inestabilidad y resultados esquivos.",
+      "tribuna": "Qué manera de arruinar un año histórico con peleas dirigenciales. El hincha napolitano se merece mucho más respeto y estabilidad.",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/01/ssc-napoli-v-chelsea-fc-uefa-champions-league-2025-26-league-phase-md8-2-1.jpg"
     },
     {
       "category": "italia",
       "category_label": "Fútbol Italiano",
-      "headline": "Inter evalúa adelantar el fichaje de Donnarumma a enero",
-      "url": "https://football-italia.net/report-inter-have-not-ruled-out-donnarumma-jan/",
-      "date": "31/12/2026",
-      "formal": "Publicado el 31/12/2026: El portero italiano ha sido vinculado fuertemente con la institución negriazul de cara al próximo verano. La directiva analiza si es posible cerrar la operación de forma inmediata.",
-      "tribuna": "Si Donnarumma se cruza de vereda a los nerazzurri, el estadio San Siro se va a caer a pedazos de puro escándalo.",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/manchester-city-v-hull-city-prem.jpg"
+      "headline": "Como: Orgullo total rumbo a Champions League",
+      "url": "https://football-italia.net/como-2026-in-review-the-journey-continues/",
+      "date": "01/01/2027",
+      "formal": "Publicado el 01/01/2027: Ningún club en Italia puede mirar el año 2026 con mayor orgullo que el Como. Bajo la dirección de Cesc Fàbregas, el equipo consolidó un proyecto histórico que lo llevó a la Champions League.",
+      "tribuna": "Lo de Cesc en el Como es derechamente una obra de arte futbolística. Nadie se esperaba verlos jugando contra los gigantes de Europa.",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/04/Como-celebrating.jpg"
     },
     {
       "category": "brasil",
       "category_label": "Fútbol Brasileño",
-      "headline": "Richarlison llega a Turquía y es presentado por el Trabzonspor",
-      "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/richarlison-chega-a-turquia-e-e-apresentado-pego-trabzonspor.ghtml",
+      "headline": "Luto en el fútbol por el fallecimiento de Arthur Sales",
+      "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/presidente-da-fifa-e-cbf-se-manifestam-sobre-morte-de-arthur-sales-profundamente-entristecido.ghtml",
       "date": "01/01/2027",
-      "formal": "Publicado el 01/01/2027: El delantero brasileño dejó oficialmente las filas del Tottenham inglés para sumarse al fútbol turco. Fue recibido con gran entusiasmo por su nuevo club y los hinchas locales.",
-      "tribuna": "Buena movida para que el 'Pombo' recupere confianza y goles en una liga que te exige dejar el alma en cada pelota.",
-      "image": ""
+      "formal": "Publicado el 01/01/2027: La Confederación Brasileña de Fútbol y la FIFA expresaron su profundo pesar por la muerte del delantero Arthur Sales. El exjugador de Vasco y Bahía falleció trágicamente a los 24 años.",
+      "tribuna": "Una tragedia tremenda que deja a todo el fútbol brasileño con el corazón destrozado. Descansa en paz, goleador.",
+      "image": "https://s2-ge.glbimg.com/f--Axe3HPpz27if22tsl9u_AFbA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/g/U/DBcu39TKWuR33TQbrpHw/arthur.jpeg"
     },
     {
       "category": "brasil",
       "category_label": "Fútbol Brasileño",
-      "headline": "Botafogo anuncia a Rodrigo Caetano para comandar el fútbol",
-      "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/botafogo-anuncia-a-contratacao-do-diretor-rodrigo-caetano.ghtml",
+      "headline": "Atlético-MG comunica salida de trío y agente libre",
+      "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2027/01/01/atletico-mg-comunica-saida-de-trio-e-cria-do-sao-paulo-fica-livre-no-mercado.ghtml",
       "date": "01/01/2027",
-      "formal": "Publicado el 01/01/2027: El club carioca oficializó la contratación del experimentado director deportivo con miras a los desafíos de 2027. El directivo abogó por la unidad y el crecimiento institucional.",
-      "tribuna": "Con un gerente serio ordenando la casa, el 'Fogão' demuestra que quiere pelear cosas grandes y dejar atrás los papelones.",
-      "image": "https://s2-ge.glbimg.com/DVF5pfJblYZTnIP2mVUZGIQ3MCo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/E/g/3wFxKoQyAbOBAEPzXCtQ/ac4e9b2a394741c2a90b179a950763f7.png"
+      "formal": "Publicado el 01/01/2027: El club mineiro oficializó el término de contrato de tres jugadores, destacando la salida del volante Tomás Pere. Las altas inversiones de temporadas pasadas obligan a una profunda limpieza de plantilla.",
+      "tribuna": "Era hora de limpiar el camarín de contratos caros que no rindieron nada. A barajar y dar de nuevo en Belo Horizonte.",
+      "image": "https://s2-ge.glbimg.com/xyCa6YfJvf3C6SWo1D63FfR0xwo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/R/ByzBcKSAK75H1XxNAz9Q/55596165405-df5c7df170-k.jpg"
     },
     {
       "category": "brasil",
       "category_label": "Fútbol Brasileño",
-      "headline": "Soteldo se queda en el Fluminense tras acuerdo con Santos",
-      "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2027/01/01/soteldo-permanece-no-fluminense-que-pagara-mais-r-11-milhoes-ao-santos.ghtml",
+      "headline": "Lucas Barbosa filtra su llegada al Palmeiras",
+      "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/01/lucas-barbosa-fura-anuncio-do-palmeiras-e-aparece-cantando-hino-em-festa-de-ano-novo-assista.ghtml",
       "date": "01/01/2027",
-      "formal": "Publicado el 01/01/2027: El habilidoso atacante venezolano continuará defendiendo la camiseta tricolor durante la temporada 2027. Para asegurar su continuidad, el club acordó un pago adicional al Santos.",
-      "tribuna": "Menos mal retuvieron al chamo, es de esos pocos jugadores que te inventan una jugada de la nada y levantan al estadio.",
-      "image": "https://s2-ge.glbimg.com/sqWD11h4_mfSdJZvKa3dheeSlZw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/1zVegNRMWRCiboSWmLPw/cc5ababb-a244-4293-85de-6cf7ddc4b25d.jpg"
+      "formal": "Publicado el 01/01/2027: El delantero Lucas Barbosa se adelantó al comunicado oficial de su nuevo club al aparecer cantando el himno del Verdao. Las imágenes del festejo de Año Nuevo se viralizaron rápidamente.",
+      "tribuna": "Jajaja, se mandó flor de blooper al adelantarse al departamento de prensa. Igual, bienvenido sea si viene a mojar la camiseta con ganas.",
+      "image": "https://s2-ge.glbimg.com/Newjfe3dFP7fgFxTHeXlJ4aWfFU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/R/C/rbdreJTGm2Lg2pEvgiMA/whatsapp-image-2027-01-01-at-16.24.21.jpeg"
     },
     {
       "category": "mis_equipos",
       "category_label": "AC Milan & Palestino",
-      "headline": "Milan: Análisis del 2026 entre crisis, limpieza y la era Amorim",
+      "headline": "Milan: Colapso, limpieza y revolución con Amorim",
       "url": "https://football-italia.net/milan-2026-in-review-collapse-clear-out-amorim/",
       "date": "01/01/2027",
-      "formal": "Publicado el 01/01/2027: El año del conjunto rossonero estuvo marcado por dos mitades completamente opuestas y turbulentas. Tras el colapso inicial bajo la dirección de Massimiliano Allegri, el club apostó por una profunda reestructuración.",
-      "tribuna": "¡Qué año más sufrido nos tocó vivir con el Milan! Ojalá este nuevo ciclo nos devuelva la mística y dejemos de dar lástima en la cancha.",
+      "formal": "Publicado el 01/01/2027: El año 2026 del AC Milan se dividió en dos mitades radicalmente opuestas. Tras el colapso bajo las órdenes de Massimiliano Allegri, el club apostó por una profunda reestructuración y la llegada técnica de Rúben Amorim.",
+      "tribuna": "Menos mal barajaron de nuevo porque el equipo venía dando pena en la cancha. Con Amorim hay ilusión de volver a ser el gigante de antes.",
       "image": "https://icdn.football-italia.net/wp-content/uploads/2026/03/Pervis-Estupinan-celebrate-solo.jpg"
     },
     {
       "category": "mis_equipos",
       "category_label": "AC Milan & Palestino",
-      "headline": "La reestructuración del Milan y el desafío de volver arriba",
-      "url": "https://football-italia.net/milan-2026-in-review-collapse-clear-out-amorim/",
+      "headline": "Recuerdo histórico de la garra tricolor",
+      "url": "http://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y",
       "date": "01/01/2027",
-      "formal": "Publicado el 01/01/2027: La directiva del cuadro italiano implementó drásticos cambios en su plantilla tras un año irregular. La urgencia deportiva exige pelear nuevamente los primeros puestos de la Serie A.",
-      "tribuna": "Ya basta de proyectos fallidos en Milanello; exigimos refuerzos de jerarquía y hambre de gloria para vestir esta camiseta histórica.",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/03/Pervis-Estupinan-celebrate-solo.jpg"
+      "formal": "Publicado el 01/01/2027: Palestino continúa consolidando su identidad basada en el buen trato de balón y la competitividad internacional. El club árabe prepara sus armas institucionales para la próxima temporada chilena.",
+      "tribuna": "El Tino Tino siempre da pelea contra los grandes presupuestos a puro corazón. Este año tenemos que meter a Palestino bien arriba en la tabla.",
+      "image": ""
     },
     {
       "category": "mis_equipos",
       "category_label": "AC Milan & Palestino",
-      "headline": "Palestino planifica su temporada y refuerza el plantel",
-      "url": "https://www.latercera.com/el-deportivo/noticia/competencia-de-enero-a-diciembre-revisa-el-fixture-completo-de-la-liga-de-primera-2027/",
-      "date": "31/12/2026",
-      "formal": "Publicado el 31/12/2026: El cuadro tetracolor afina los detalles de su pretemporada de cara al exigente campeonato nacional que arranca en enero. La dirigencia busca piezas clave para competir a gran nivel en copas internacionales.",
-      "tribuna": "¡Vamos con todo Tino Tino querido! A demostrar que con buen fútbol y garra se puede complicar a cualquiera en el torneo.",
-      "image": "https://www.latercera.com/resizer/v2/AYO5AWVODJEZRGNTQMS36Q2GAA.jpg?auth=561a7ebb45303e6886db4152d54daed369edf318f5746a7f766f9c83d0246db7&smart=true&width=2160&height=1440"
+      "headline": "Planificación estricta en Milanello para repuntar",
+      "url": "https://football-italia.net/3-players-watch-potential-free-2027-moves/",
+      "date": "01/01/2027",
+      "formal": "Publicado el 01/01/2027: La directiva rossonera estudia fichajes estratégicos a coste cero para reforzar el plantel en este mercado de invierno. La directiva busca corregir los errores cometidos durante el primer semestre de 2026.",
+      "tribuna": "No podemos seguir gastando plata en contrataciones que no sienten la camiseta del Milan. Hay que exigir jerarquía y hambre de gloria.",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/11/crystal-palace-fc-v-liverpool-pr-414x276.jpg"
     },
     {
       "category": "fichajes",
       "category_label": "Fichajes & Rumores",
-      "headline": "Los jugadores libres a seguir de cerca en la Serie A",
+      "headline": "Oportunidades de mercado: Libres en Serie A",
       "url": "https://football-italia.net/3-players-watch-potential-free-2027-moves/",
       "date": "01/01/2027",
-      "player_name": "Varios futbolistas",
+      "player_name": "Varios jugadores",
       "from_club": "Serie A",
       "to_club": "Agente libre",
       "transfer_status": "RUMOR",
@@ -216,38 +216,38 @@
     {
       "category": "fichajes",
       "category_label": "Fichajes & Rumores",
-      "headline": "Inter analiza la incorporación de Gianluigi Donnarumma",
-      "url": "https://football-italia.net/report-inter-have-not-ruled-out-donnarumma-jan/",
-      "date": "31/12/2026",
-      "player_name": "Gianluigi Donnarumma",
-      "from_club": "Paris Saint-Germain",
-      "to_club": "Inter de Milán",
-      "transfer_status": "RUMOR",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/manchester-city-v-hull-city-prem.jpg"
-    },
-    {
-      "category": "fichajes",
-      "category_label": "Fichajes & Rumores",
-      "headline": "Iván Marcone renueva su contrato con Independiente",
-      "url": "https://www.ole.com.ar/independiente/ivan-marcone-renovacion-contrato-diciembre-2027_0_Uxi6CYnlHS.html",
-      "date": "31/12/2026",
-      "player_name": "Iván Marcone",
-      "from_club": "Independiente",
-      "to_club": "Independiente",
-      "transfer_status": "OFICIAL",
-      "image": "https://www.ole.com.ar/images/2026/12/31/Gg1tX9_uP_1200x630__1.jpg"
-    },
-    {
-      "category": "fichajes",
-      "category_label": "Fichajes & Rumores",
-      "headline": "Richarlison es presentado oficialmente en el Trabzonspor",
-      "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/richarlison-chega-a-turquia-e-e-apresentado-pelo-trabzonspor.ghtml",
+      "headline": "Alexis Sánchez cerca de firmar por la U",
+      "url": "https://www.latercera.com/el-deportivo/noticia/acuerdo-mutuo-de-rescision-de-contrato-montreal-anuncia-la-salida-de-alexis-sanchez/",
       "date": "01/01/2027",
-      "player_name": "Richarlison",
-      "from_club": "Tottenham Hotspur",
-      "to_club": "Trabzonspor",
-      "transfer_status": "OFICIAL",
-      "image": "https://s2-ge.glbimg.com/u1nccvceVcT1p1XKkVdvhCYcfQA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/m/S/w1tB13Ruqu2AKyghEOgQ/ha87huhxuaavlr9.jpg"
+      "player_name": "Alexis Sánchez",
+      "from_club": "CF Montreal",
+      "to_club": "Universidad de Chile",
+      "transfer_status": "RUMOR",
+      "image": "https://www.latercera.com/resizer/v2/HZMZJ2H6JJANRJCP7ETPPJOVWI.png?auth=19b759ca3b93572f57aac02181cf87dda58416dd8519ea62f788e7c5401c0f76&smart=true&width=1302&height=897"
+    },
+    {
+      "category": "fichajes",
+      "category_label": "Fichajes & Rumores",
+      "headline": "André Silva negocia su salida rumbo a Athletico-PR",
+      "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/sao-paulo-negocia-rescisao-de-contrato-de-andre-silva-que-deve-ir-para-o-athletico-pr.ghtml",
+      "date": "01/01/2027",
+      "player_name": "André Silva",
+      "from_club": "São Paulo",
+      "to_club": "Athletico-PR",
+      "transfer_status": "RUMOR",
+      "image": "https://s2-ge.glbimg.com/HVKI0sx2GmiRK7rjo3s6JfoVjFc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/P/OIB2BfSqiil986J4uW2w/rib1027.jpg"
+    },
+    {
+      "category": "fichajes",
+      "category_label": "Fichajes & Rumores",
+      "headline": "Botafogo negocia la transferencia de Artur al Bahia",
+      "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/botafogo-negocia-a-transferencia-do-atacante-artur-ao-bahia.ghtml",
+      "date": "01/01/2027",
+      "player_name": "Artur",
+      "from_club": "Botafogo",
+      "to_club": "Bahia",
+      "transfer_status": "RUMOR",
+      "image": "https://s2-ge.glbimg.com/ezSx85gOLptlGtsBL0IuHLweEvA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/a/e/ozIKhMTOKH13VYpCtTww/54940652128-bb0a8251fd-k.jpg"
     }
   ]
 }
